@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02 11:38",
-  "uploaded_total": 278,
-  "pending_total": 69,
+  "generated_at": "2026-12-03 11:17",
+  "uploaded_total": 284,
+  "pending_total": 63,
   "quota_cap": 6,
   "quota_today_used": 6,
   "playlists_count": 15,
@@ -10,9 +10,9 @@
     "2026-09-29"
   ],
   "last_upload": {
-    "at_short": "12-02 11:38",
+    "at_short": "12-03 11:17",
     "date": "2026-09-29",
-    "seq": 43
+    "seq": 49
   },
   "privacy_total_recorded": 160,
   "sharing_counts": {
@@ -195,6 +195,10 @@
     [
       "12-02",
       4
+    ],
+    [
+      "12-03",
+      6
     ]
   ],
   "groups": [
@@ -1591,7 +1595,7 @@
     {
       "date": "2026-09-29",
       "playlist_id": "PLEgGoZokau5M",
-      "count": 43,
+      "count": 49,
       "shared_done": 0,
       "videos": [
         {
@@ -1851,6 +1855,42 @@
           "filename": "DJI_20260929180038_0088_D.MP4",
           "uploaded_at": "2026-12-02 11:38",
           "shared": "pending"
+        },
+        {
+          "id": "GJ06UTr6Wa8",
+          "filename": "DJI_20260929180118_0089_D.MP4",
+          "uploaded_at": "2026-12-03 11:12",
+          "shared": "pending"
+        },
+        {
+          "id": "3rbTfnxZk8I",
+          "filename": "DJI_20260929180510_0090_D.MP4",
+          "uploaded_at": "2026-12-03 11:15",
+          "shared": "pending"
+        },
+        {
+          "id": "y0AwLX2cpGg",
+          "filename": "DJI_20260929181534_0104_D.MP4",
+          "uploaded_at": "2026-12-03 11:15",
+          "shared": "pending"
+        },
+        {
+          "id": "DOIKGFdJ4p0",
+          "filename": "DJI_20260929181648_0105_D.MP4",
+          "uploaded_at": "2026-12-03 11:16",
+          "shared": "pending"
+        },
+        {
+          "id": "-ZTz4nBW-sY",
+          "filename": "DJI_20260929181904_0106_D.MP4",
+          "uploaded_at": "2026-12-03 11:16",
+          "shared": "pending"
+        },
+        {
+          "id": "OthVvs9YOm0",
+          "filename": "DJI_20260930061522_0107_D.MP4",
+          "uploaded_at": "2026-12-03 11:17",
+          "shared": "pending"
         }
       ]
     },
@@ -1973,6 +2013,48 @@
   ],
   "recent": [
     {
+      "id": "OthVvs9YOm0",
+      "filename": "DJI_20260930061522_0107_D.MP4",
+      "uploaded_at": "2026-12-03 11:17",
+      "date": "2026-09-29",
+      "shared": "pending"
+    },
+    {
+      "id": "-ZTz4nBW-sY",
+      "filename": "DJI_20260929181904_0106_D.MP4",
+      "uploaded_at": "2026-12-03 11:16",
+      "date": "2026-09-29",
+      "shared": "pending"
+    },
+    {
+      "id": "DOIKGFdJ4p0",
+      "filename": "DJI_20260929181648_0105_D.MP4",
+      "uploaded_at": "2026-12-03 11:16",
+      "date": "2026-09-29",
+      "shared": "pending"
+    },
+    {
+      "id": "y0AwLX2cpGg",
+      "filename": "DJI_20260929181534_0104_D.MP4",
+      "uploaded_at": "2026-12-03 11:15",
+      "date": "2026-09-29",
+      "shared": "pending"
+    },
+    {
+      "id": "3rbTfnxZk8I",
+      "filename": "DJI_20260929180510_0090_D.MP4",
+      "uploaded_at": "2026-12-03 11:15",
+      "date": "2026-09-29",
+      "shared": "pending"
+    },
+    {
+      "id": "GJ06UTr6Wa8",
+      "filename": "DJI_20260929180118_0089_D.MP4",
+      "uploaded_at": "2026-12-03 11:12",
+      "date": "2026-09-29",
+      "shared": "pending"
+    },
+    {
       "id": "Kvl407EhtHc",
       "filename": "DJI_20260929180038_0088_D.MP4",
       "uploaded_at": "2026-12-02 11:38",
@@ -1997,48 +2079,6 @@
       "id": "z-I9o6n_LSA",
       "filename": "DJI_20260929174948_0085_D.MP4",
       "uploaded_at": "2026-12-02 11:35",
-      "date": "2026-09-29",
-      "shared": "pending"
-    },
-    {
-      "id": "aZDitW2x63A",
-      "filename": "DJI_20260929174826_0084_D.MP4",
-      "uploaded_at": "2026-12-01 23:36",
-      "date": "2026-09-29",
-      "shared": "pending"
-    },
-    {
-      "id": "AKYCtzg2UDs",
-      "filename": "DJI_20260929173433_0083_D.MP4",
-      "uploaded_at": "2026-12-01 23:22",
-      "date": "2026-09-29",
-      "shared": "pending"
-    },
-    {
-      "id": "3WyWostVlxc",
-      "filename": "DJI_20260929172952_0082_D.MP4",
-      "uploaded_at": "2026-12-01 10:52",
-      "date": "2026-09-29",
-      "shared": "pending"
-    },
-    {
-      "id": "h91KF3pDluU",
-      "filename": "DJI_20260929162256_0081_D.MP4",
-      "uploaded_at": "2026-12-01 10:52",
-      "date": "2026-09-29",
-      "shared": "pending"
-    },
-    {
-      "id": "dTXE7QX-afo",
-      "filename": "DJI_20260929160955_0080_D.MP4",
-      "uploaded_at": "2026-12-01 10:51",
-      "date": "2026-09-29",
-      "shared": "pending"
-    },
-    {
-      "id": "M1AHK7IQb7E",
-      "filename": "DJI_20260929160421_0079_D.MP4",
-      "uploaded_at": "2026-12-01 10:50",
       "date": "2026-09-29",
       "shared": "pending"
     }
